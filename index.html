@@ -440,9 +440,9 @@
           <!-- Інформер Open-Meteo запитує лише фіксовані координати Львова. -->
           <aside aria-label="Погода перед виходом" class="weather7">
             <h3>Погода у Львові</h3>
-            <p id="forecast" role="status">Перевіряємо погоду…</p>
+            <p id="forecast" role="status" aria-atomic="true">Для оновлення погоди увімкни JavaScript.</p>
             <a title="Дані Open-Meteo" href="https://open-meteo.com/">Дані Open-Meteo ↗</a>
-            <button id="refresh" type="button">Оновити</button>
+            <button id="refresh" type="button" aria-controls="forecast" disabled>Оновити</button>
           </aside>
         </div>
         <iframe class="frame7 map7" title="Карта проїзду до ТРЦ Forum Lviv у Львові"

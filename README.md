@@ -2,7 +2,7 @@
 
 Україномовний сервіс для вибору фільму. Вкажи настрій, час, компанію й вікову категорію або вибери одну з шести готових добірок. Сторінка покаже дві стрічки з короткими описами та посиланнями на JustWatch.
 
-[GitHub Pages](https://cherr1ks.github.io/vechir-u-kadri/) · [Netlify](https://incandescent-lokum-8bd025.netlify.app/)
+[GitHub Pages](https://cherr1ks.github.io/vechir-u-kadri/) · [Netlify](https://vechir-u-kadri.netlify.app/)
 
 ## Локальний запуск
 
