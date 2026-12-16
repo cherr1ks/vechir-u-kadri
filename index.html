@@ -416,7 +416,7 @@
         </p>
         <a title="Змінити відповіді" href="#pick" class="change text-honey mt-4 underline" hidden>Змінити відповіді</a>
       </section>
-      <!-- Відео. Контейнер зберігає 16:9, поки завантажується плеєр YouTube. -->
+      <!-- Перегляд без залежності від HTTP Referer для YouTube. -->
       <section class="wrap7 feature7" id="film" aria-labelledby="film-title">
         <div>
           <p class="eyebrow">Кінозал · 10 хв</p>
@@ -425,9 +425,13 @@
           <p>Комедійна короткометражка Blender Foundation без діалогів. Увімкни її, якщо на повний метр сьогодні бракує часу.</p>
           <a title="Дивитися на YouTube" href="https://www.youtube.com/watch?v=aqz-KE-bpKQ">Дивитися на YouTube ↗</a>
         </div>
-        <iframe class="frame7 movie7" loading="lazy" title="Big Buck Bunny — короткометражний фільм Blender"
-          src="https://www.youtube-nocookie.com/embed/aqz-KE-bpKQ" referrerpolicy="strict-origin-when-cross-origin"
-          allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+        <video class="frame7 movie7" controls playsinline preload="none"
+          aria-label="Big Buck Bunny — короткометражний фільм Blender"
+          poster="https://i.ytimg.com/vi/aqz-KE-bpKQ/maxresdefault.jpg">
+          <source src="https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4" type="video/mp4">
+          <source src="https://archive.org/download/BigBuckBunny_328/BigBuckBunny_512kb.mp4" type="video/mp4">
+          <a href="https://www.youtube.com/watch?v=aqz-KE-bpKQ">Дивитися на YouTube</a>
+        </video>
       </section>
       <!-- Карта Google Maps. Адреса кінотеатру доступна і без карти. -->
       <section class="wrap7 feature7" id="cinema" aria-labelledby="cinema-title">
